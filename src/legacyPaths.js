@@ -1,8 +1,8 @@
 // The old addresses of this exhibition's legacy site and the record each one
 // opens here: a fixed list kept in the site (Inventory Principles, "Old
 // legacy addresses are redirected from a fixed list kept in the site").
-// Written once, on 2026-12-06, from the data package's items, partners and tags
-// (378 items, 96 partners, 413 tags). The ids are stable across
+// Written once, on 2026-12-06, from the data package's items, partners, tags
+// and themes (378 items, 96 partners, 413 tags, 29 themes). The ids are stable across
 // re-imports, and a new record never has a legacy address, so the list
 // doesn't grow.
 //
@@ -10,7 +10,9 @@
 // segments joined by "/", lowercase. partners: "<country>/<legacy id>" of a
 // legacy partner page (/partner/… and /partner-objects/…), hidden partners
 // left out as before. tags: a legacy facet value in an old collection
-// address (?material=…), the tag's legacy id.
+// address (?material=…), the tag's legacy id. themes: a legacy theme
+// number in an old collection address (?theme=…&subtheme=…), legacy's
+// theme id, and the theme or sub-theme it names here.
 export const legacyPaths = Object.freeze({
   items: Object.freeze({
     "mwnf3/monuments/isl/dz/mon01/24": "b381524f-09dd-5a75-8920-d87af44e1cd5",
@@ -904,5 +906,36 @@ export const legacyPaths = Object.freeze({
     "type_248e": "7b9ecdf6-3745-52ff-9935-47e1068d666f",
     "type_248f": "d49bdb5d-a526-5602-ae27-dddb22c7d0a0",
     "type_2490": "a3651f36-6242-50f4-8c07-1077e9020fac",
+  }),
+  themes: Object.freeze({
+    "0": "d6e87885-c723-578b-94ce-90f46d8638c0",
+    "1": "d895a076-21e8-5cd0-809f-8d8046a05a60",
+    "2": "44aa7a89-e3c8-529a-978f-03b6e356816c",
+    "3": "bf8e9642-abed-5b40-9dad-cfc435f0647c",
+    "5": "238a4c4f-8bb3-584d-829b-208cef78fb0c",
+    "6": "2d0d49ee-aadb-57d5-a311-4e85d98f1dc1",
+    "13": "efb15863-4613-54f9-9175-ff58c521d782",
+    "14": "6a5071c2-d01d-519b-9fc3-c51994784f7e",
+    "18": "39cb0400-0972-5deb-b20b-7ff5ae2ab902",
+    "19": "99437e6b-b376-5f86-9a58-f2f1bbf55c32",
+    "20": "88243574-b43d-52e0-96f3-587fec892cd3",
+    "21": "d8c7a0b9-0782-5614-b08e-7125add26515",
+    "22": "cacd508c-ac3e-57b1-bbbe-26babcbf2131",
+    "23": "1929cd0e-6d83-5217-b6f4-6dafbb13c89b",
+    "24": "c409179d-f3e3-5b3c-b6d6-f525504051a8",
+    "25": "ee52ce40-15e6-5226-940a-be419a8f8606",
+    "26": "1089dcf7-ccf9-5327-a627-5d187eeff616",
+    "27": "6cb087a8-0f2b-5d20-968d-ab61f692867d",
+    "29": "735e5e35-f62a-5302-96aa-f2e9a69130dd",
+    "30": "4820bede-ded6-5414-b6ec-aadb0f259f5a",
+    "31": "340e2c5d-de63-5f2d-aff1-0202018fb322",
+    "32": "d5ad3026-c4d4-5745-afb9-164c36e226b9",
+    "33": "f409fb59-4b8b-5176-b415-788d1bc965d4",
+    "34": "91c22cc7-61aa-5122-9cb0-9b4edc616779",
+    "36": "b7ef5340-5385-5a3c-a441-d738e99f2269",
+    "37": "197de4dc-e60d-526d-91ef-7ab61f66baca",
+    "42": "fbc88500-65ce-5081-90df-faf94cdf1a32",
+    "43": "8818b6b4-68f6-5cce-bc26-8dc0b3603340",
+    "44": "2d56f50e-20ad-5149-ad19-f3994d865877",
   }),
 })
